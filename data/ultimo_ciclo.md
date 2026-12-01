@@ -1,6 +1,6 @@
 ```
-Ciclo 331 · 2026-11-30 21:15 UTC · 1217 pares · 84s
+Ciclo 332 · 2026-12-01 10:44 UTC · 1217 pares · 84s
 Equity paper: 473.34 € · caja 473.34 € · abiertas 0
-Vigilancia (DIV3 <48h): 38 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: WLFI(0h), QUBIC(4h), CAW(7h), AMGNON(27h), RE(28h), Q(16h), QNT(1h), EIGEN(16h), BIO(28h), H(31h), ARB(0h), JASMY(8h), TURBO(15h), BMT(16h), CYBER(23h)
+Vigilancia (DIV3 <48h): 44 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
+Vigilancia: WFI(1h), QUBIC(17h), WLFI(13h), SOXSON(1h), AMGNON(40h), CAW(20h), RE(41h), QNT(14h), ARB(13h), MANTRA(46h), EIGEN(29h), H(44h), BIO(41h), JASMY(21h), KIMCHI(20h)
 ```
