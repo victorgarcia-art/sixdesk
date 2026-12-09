@@ -1,89 +1,89 @@
 {
- "ts": 1796761037872,
+ "ts": 1796794460475,
  "watch": [
   {
    "symbol": "XPLUSDT",
-   "div3_hours_ago": 25,
+   "div3_hours_ago": 34,
    "rsi_pivot": 41.5,
-   "vol24": 3080594,
-   "price": 0.02436
+   "vol24": 2348178,
+   "price": 0.02391
   },
   {
    "symbol": "LUNRONUSDT",
-   "div3_hours_ago": 37,
+   "div3_hours_ago": 46,
    "rsi_pivot": 65.2,
-   "vol24": 147368,
-   "price": 9.97
+   "vol24": 148275,
+   "price": 9.78
   },
   {
    "symbol": "GEONUSDT",
-   "div3_hours_ago": 29,
+   "div3_hours_ago": 38,
    "rsi_pivot": 50.1,
-   "vol24": 147303,
-   "price": 334.64
-  },
-  {
-   "symbol": "NESUSDT",
-   "div3_hours_ago": 4,
-   "rsi_pivot": 28.5,
-   "vol24": 77028,
-   "price": 0.12788
+   "vol24": 145206,
+   "price": 333.83
   },
   {
    "symbol": "FFUSDT",
-   "div3_hours_ago": 14,
+   "div3_hours_ago": 23,
    "rsi_pivot": 46.1,
-   "vol24": 72495,
-   "price": 0.0504
+   "vol24": 80395,
+   "price": 0.05464
+  },
+  {
+   "symbol": "NESUSDT",
+   "div3_hours_ago": 13,
+   "rsi_pivot": 28.5,
+   "vol24": 78796,
+   "price": 0.11583
   },
   {
    "symbol": "MORPHOUSDT",
-   "div3_hours_ago": 34,
+   "div3_hours_ago": 43,
    "rsi_pivot": 48.2,
-   "vol24": 69979,
-   "price": 1.267
+   "vol24": 73012,
+   "price": 1.2096
   },
   {
    "symbol": "CAUSDT",
-   "div3_hours_ago": 15,
+   "div3_hours_ago": 24,
    "rsi_pivot": 49.3,
-   "vol24": 68182,
-   "price": 0.16676
+   "vol24": 67070,
+   "price": 0.16619
   },
   {
    "symbol": "XCXUSDT",
-   "div3_hours_ago": 5,
-   "rsi_pivot": 39.1,
-   "vol24": 62977,
-   "price": 0.00089
+   "div3_hours_ago": 6,
+   "rsi_pivot": 41.7,
+   "vol24": 62402,
+   "price": 0.0008984
+  },
+  {
+   "symbol": "EULUSDT",
+   "div3_hours_ago": 3,
+   "rsi_pivot": 38.3,
+   "vol24": 59005,
+   "price": 0.7068
   },
   {
    "symbol": "ASSUSDT",
-   "div3_hours_ago": 24,
+   "div3_hours_ago": 33,
    "rsi_pivot": 36.3,
-   "vol24": 56057,
-   "price": 4.549e-10
+   "vol24": 57017,
+   "price": 4.752e-10
   },
   {
    "symbol": "SXTUSDT",
-   "div3_hours_ago": 18,
+   "div3_hours_ago": 27,
    "rsi_pivot": 37.4,
-   "vol24": 55100,
-   "price": 0.006983
-  },
-  {
-   "symbol": "QUAIUSDT",
-   "div3_hours_ago": 43,
-   "rsi_pivot": 42.9,
-   "vol24": 54915,
-   "price": 0.005759
+   "vol24": 54662,
+   "price": 0.006598
   },
   {
    "symbol": "VINUUSDT",
-   "div3_hours_ago": 34,
+   "div3_hours_ago": 43,
    "rsi_pivot": 30.6,
-   "vol24": 53662,
-   "price": 3.735e-10
+   "vol24": 52226,
+   "price": 3.583e-10
   }
  ]
 }
