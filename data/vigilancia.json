@@ -1,201 +1,285 @@
 {
- "ts": 1797310655739,
+ "ts": 1797382964656,
  "watch": [
   {
-   "symbol": "ZIGUSDT",
-   "div3_hours_ago": 29,
-   "rsi_pivot": 49.5,
-   "vol24": 279109,
-   "price": 0.024303
-  },
-  {
-   "symbol": "NIGHTUSDT",
-   "div3_hours_ago": 34,
-   "rsi_pivot": 41.2,
-   "vol24": 264573,
-   "price": 0.03471
-  },
-  {
-   "symbol": "TRUTHUSDT",
-   "div3_hours_ago": 1,
-   "rsi_pivot": 37.2,
-   "vol24": 197650,
-   "price": 0.006046
-  },
-  {
-   "symbol": "ZBCNUSDT",
-   "div3_hours_ago": 0,
-   "rsi_pivot": 43.4,
-   "vol24": 180124,
-   "price": 0.001293
-  },
-  {
-   "symbol": "MPONUSDT",
-   "div3_hours_ago": 24,
-   "rsi_pivot": 52.3,
-   "vol24": 153013,
-   "price": 34.15
-  },
-  {
-   "symbol": "CVXONUSDT",
-   "div3_hours_ago": 25,
-   "rsi_pivot": 46.1,
-   "vol24": 145959,
-   "price": 201.08
-  },
-  {
-   "symbol": "ATUSDT",
-   "div3_hours_ago": 0,
-   "rsi_pivot": 21.7,
-   "vol24": 112180,
-   "price": 0.05053
+   "symbol": "GNOUSDT",
+   "div3_hours_ago": 12,
+   "rsi_pivot": 29.5,
+   "vol24": 216816,
+   "price": 68.63
   },
   {
    "symbol": "GRVTUSDT",
-   "div3_hours_ago": 13,
+   "div3_hours_ago": 34,
    "rsi_pivot": 43.3,
-   "vol24": 106380,
-   "price": 0.1202
+   "vol24": 199480,
+   "price": 0.115
   },
   {
-   "symbol": "ZYLOUSDT",
-   "div3_hours_ago": 33,
-   "rsi_pivot": 53.7,
-   "vol24": 88165,
-   "price": 0.02422
+   "symbol": "ZBCNUSDT",
+   "div3_hours_ago": 21,
+   "rsi_pivot": 43.4,
+   "vol24": 190822,
+   "price": 0.001421
   },
   {
-   "symbol": "LDOUSDT",
-   "div3_hours_ago": 30,
-   "rsi_pivot": 41.9,
-   "vol24": 77168,
-   "price": 0.1818
+   "symbol": "MPONUSDT",
+   "div3_hours_ago": 45,
+   "rsi_pivot": 52.3,
+   "vol24": 155155,
+   "price": 32.38
   },
   {
-   "symbol": "TETUSDT",
-   "div3_hours_ago": 7,
-   "rsi_pivot": 36.6,
-   "vol24": 65338,
-   "price": 0.2721
+   "symbol": "CVXONUSDT",
+   "div3_hours_ago": 46,
+   "rsi_pivot": 46.1,
+   "vol24": 155047,
+   "price": 194.61
   },
   {
-   "symbol": "ACEUSDT",
-   "div3_hours_ago": 27,
-   "rsi_pivot": 40.4,
-   "vol24": 61981,
-   "price": 0.06806
+   "symbol": "AEHRONUSDT",
+   "div3_hours_ago": 4,
+   "rsi_pivot": 46.1,
+   "vol24": 152423,
+   "price": 42.78
   },
   {
-   "symbol": "MAGMAUSDT",
-   "div3_hours_ago": 40,
-   "rsi_pivot": 42.7,
-   "vol24": 61250,
-   "price": 0.19888
+   "symbol": "PLUGONUSDT",
+   "div3_hours_ago": 5,
+   "rsi_pivot": 47.8,
+   "vol24": 143292,
+   "price": 0.999
   },
   {
-   "symbol": "KITEUSDT",
-   "div3_hours_ago": 13,
-   "rsi_pivot": 33.7,
-   "vol24": 61199,
-   "price": 0.06322
+   "symbol": "BLESSUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 29.5,
+   "vol24": 117073,
+   "price": 0.010169
   },
   {
-   "symbol": "STREAMUSDT",
-   "div3_hours_ago": 13,
-   "rsi_pivot": 69.9,
-   "vol24": 60854,
-   "price": 0.008653
+   "symbol": "TRUTHUSDT",
+   "div3_hours_ago": 22,
+   "rsi_pivot": 37.2,
+   "vol24": 103841,
+   "price": 0.006327
   },
   {
-   "symbol": "FIROUSDT",
-   "div3_hours_ago": 44,
-   "rsi_pivot": 46.5,
-   "vol24": 60510,
-   "price": 0.5341
-  },
-  {
-   "symbol": "BASUSDT",
-   "div3_hours_ago": 23,
-   "rsi_pivot": 36.4,
-   "vol24": 58776,
-   "price": 0.010356
-  },
-  {
-   "symbol": "AIOTUSDT",
-   "div3_hours_ago": 10,
-   "rsi_pivot": 47.4,
-   "vol24": 58623,
-   "price": 0.074703
-  },
-  {
-   "symbol": "COTIUSDT",
-   "div3_hours_ago": 30,
-   "rsi_pivot": 40.0,
-   "vol24": 56794,
-   "price": 0.005507
+   "symbol": "ATUSDT",
+   "div3_hours_ago": 21,
+   "rsi_pivot": 21.7,
+   "vol24": 89656,
+   "price": 0.04775
   },
   {
    "symbol": "DCTYUSDT",
-   "div3_hours_ago": 28,
-   "rsi_pivot": 42.1,
-   "vol24": 56721,
-   "price": 0.000337
+   "div3_hours_ago": 1,
+   "rsi_pivot": 40.0,
+   "vol24": 70673,
+   "price": 0.0003161
+  },
+  {
+   "symbol": "UPUSDT",
+   "div3_hours_ago": 13,
+   "rsi_pivot": 36.5,
+   "vol24": 62348,
+   "price": 0.07855
+  },
+  {
+   "symbol": "XPRUSDT",
+   "div3_hours_ago": 12,
+   "rsi_pivot": 45.5,
+   "vol24": 61815,
+   "price": 0.00131
+  },
+  {
+   "symbol": "MANYUUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 43.8,
+   "vol24": 61533,
+   "price": 2.143e-09
+  },
+  {
+   "symbol": "KITEUSDT",
+   "div3_hours_ago": 34,
+   "rsi_pivot": 33.7,
+   "vol24": 59501,
+   "price": 0.05849
+  },
+  {
+   "symbol": "RSCUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 45.6,
+   "vol24": 58864,
+   "price": 0.031
+  },
+  {
+   "symbol": "GRIFFAINUSDT",
+   "div3_hours_ago": 1,
+   "rsi_pivot": 26.9,
+   "vol24": 58636,
+   "price": 0.007635
+  },
+  {
+   "symbol": "STREAMUSDT",
+   "div3_hours_ago": 34,
+   "rsi_pivot": 69.9,
+   "vol24": 58410,
+   "price": 0.008566
+  },
+  {
+   "symbol": "PONKEUSDT",
+   "div3_hours_ago": 5,
+   "rsi_pivot": 33.9,
+   "vol24": 57927,
+   "price": 0.0114
+  },
+  {
+   "symbol": "BASUSDT",
+   "div3_hours_ago": 44,
+   "rsi_pivot": 36.4,
+   "vol24": 57336,
+   "price": 0.010524
+  },
+  {
+   "symbol": "XECUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 46.6,
+   "vol24": 57079,
+   "price": 4.369e-06
+  },
+  {
+   "symbol": "ARXUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 30.3,
+   "vol24": 56992,
+   "price": 0.1463
   },
   {
    "symbol": "STEPNUSDT",
-   "div3_hours_ago": 5,
+   "div3_hours_ago": 26,
    "rsi_pivot": 48.0,
-   "vol24": 56647,
-   "price": 0.004144
+   "vol24": 56626,
+   "price": 0.004178
   },
   {
-   "symbol": "APEXUSDT",
-   "div3_hours_ago": 26,
-   "rsi_pivot": 42.2,
-   "vol24": 56387,
-   "price": 0.1277
+   "symbol": "ONUSDT",
+   "div3_hours_ago": 1,
+   "rsi_pivot": 45.3,
+   "vol24": 56452,
+   "price": 0.06659
+  },
+  {
+   "symbol": "SAGAUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 29.2,
+   "vol24": 56283,
+   "price": 0.0119
+  },
+  {
+   "symbol": "AIOTUSDT",
+   "div3_hours_ago": 31,
+   "rsi_pivot": 47.4,
+   "vol24": 56106,
+   "price": 0.07057
   },
   {
    "symbol": "XNYUSDT",
-   "div3_hours_ago": 12,
+   "div3_hours_ago": 33,
    "rsi_pivot": 38.1,
-   "vol24": 55848,
-   "price": 0.003477
+   "vol24": 55966,
+   "price": 0.003568
   },
   {
-   "symbol": "ACHUSDT",
-   "div3_hours_ago": 37,
-   "rsi_pivot": 45.4,
-   "vol24": 55769,
-   "price": 0.002795
+   "symbol": "POPCATUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 30.7,
+   "vol24": 55920,
+   "price": 0.02252
+  },
+  {
+   "symbol": "FWOGUSDT",
+   "div3_hours_ago": 3,
+   "rsi_pivot": 40.1,
+   "vol24": 55807,
+   "price": 0.002511
+  },
+  {
+   "symbol": "APEXUSDT",
+   "div3_hours_ago": 47,
+   "rsi_pivot": 42.2,
+   "vol24": 55502,
+   "price": 0.1215
+  },
+  {
+   "symbol": "TACUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 41.6,
+   "vol24": 55370,
+   "price": 0.000901
+  },
+  {
+   "symbol": "CGNUSDT",
+   "div3_hours_ago": 14,
+   "rsi_pivot": 47.2,
+   "vol24": 55201,
+   "price": 0.001869
+  },
+  {
+   "symbol": "IDUSDT",
+   "div3_hours_ago": 11,
+   "rsi_pivot": 41.8,
+   "vol24": 54994,
+   "price": 0.01705
   },
   {
    "symbol": "GTCUSDT",
-   "div3_hours_ago": 24,
+   "div3_hours_ago": 45,
    "rsi_pivot": 41.4,
-   "vol24": 54805,
-   "price": 0.08752
+   "vol24": 54480,
+   "price": 0.08554
   },
   {
-   "symbol": "PSGUSDT",
-   "div3_hours_ago": 2,
-   "rsi_pivot": 54.1,
-   "vol24": 54423,
-   "price": 0.2497
+   "symbol": "CPHUSDT",
+   "div3_hours_ago": 7,
+   "rsi_pivot": 49.7,
+   "vol24": 54098,
+   "price": 0.003431
   },
   {
    "symbol": "SSVUSDT",
-   "div3_hours_ago": 20,
+   "div3_hours_ago": 41,
    "rsi_pivot": 44.7,
-   "vol24": 51703,
-   "price": 1.587
+   "vol24": 54080,
+   "price": 1.589
   },
   {
-   "symbol": "BERTUSDT",
-   "div3_hours_ago": 45,
-   "rsi_pivot": 38.9,
-   "vol24": 50659,
-   "price": 0.006839
+   "symbol": "YGGUSDT",
+   "div3_hours_ago": 1,
+   "rsi_pivot": 44.6,
+   "vol24": 54005,
+   "price": 0.01804
+  },
+  {
+   "symbol": "PSGUSDT",
+   "div3_hours_ago": 23,
+   "rsi_pivot": 54.1,
+   "vol24": 53623,
+   "price": 0.2495
+  },
+  {
+   "symbol": "PLAYUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 38.6,
+   "vol24": 53395,
+   "price": 0.00558
+  },
+  {
+   "symbol": "MENGOUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 36.1,
+   "vol24": 50945,
+   "price": 0.01037
   }
  ]
 }
