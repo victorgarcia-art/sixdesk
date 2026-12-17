@@ -1,6 +1,6 @@
 {
- "equity_eur": 476.68,
- "cash_eur": 338.1,
+ "equity_eur": 476.83,
+ "cash_eur": 269.96,
  "positions": {
   "GRIFFAINUSDT": {
    "qty": 8509.23391370174,
@@ -20,6 +20,16 @@
    "target_price": 102.87899999999999,
    "opened_ts": 1797473747153,
    "thesis": "triple divergencia alcista hace 2h + ruptura por compresión con volumen 0.99σ",
+   "einstein": "sin LLM: regla pura"
+  },
+  "HBARUSDT": {
+   "qty": 1452.5990718407477,
+   "entry_price": 0.04679,
+   "cost_eur": 68.14,
+   "stop_price": 0.043514699999999996,
+   "target_price": 0.053808499999999995,
+   "opened_ts": 1797524911185,
+   "thesis": "triple divergencia alcista hace 16h + ruptura por compresión con volumen 0.86σ",
    "einstein": "sin LLM: regla pura"
   }
  },
@@ -323,5 +333,5 @@
   }
  ],
  "lessons": [],
- "cycles": 362
+ "cycles": 363
 }

@@ -1,6 +1,7 @@
 ```
-Ciclo 362 · 2026-12-17 09:38 UTC · 1190 pares · 82s
-Equity paper: 476.68 € · caja 338.10 € · abiertas 2
-Vigilancia (DIV3 <48h): 73 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: XLM(27h), HBAR(9h), MTX(11h), CLO(26h), BLESS(34h), JPMON(11h), GNO(44h), PYPLON(13h), MPON(26h), AEHRON(36h), ONDSON(11h), BAON(11h), PLUGON(37h), CNPY(15h), CLAUDIA(26h)
+Ciclo 363 · 2026-12-17 16:28 UTC · 1173 pares · 81s
+Equity paper: 476.83 € · caja 269.96 € · abiertas 3
+Vigilancia (DIV3 <48h): 68 · Setups DIV3→ruptura: 1 · aprobados 1 · rechazados 0
+✅ HBARUSDT @ 0.04679 · 68.14 € · stop 0.0435147 · obj 0.0538085 · sin LLM: regla pura
+Vigilancia: XLM(34h), HBAR(16h), MTX(18h), VERITY(37h), CLO(33h), PYPLON(20h), JPMON(18h), ONDSON(18h), AEHRON(43h), BAON(18h), MPON(33h), PLUGON(44h), CNPY(22h), BLESS(41h), POL(16h)
 ```
