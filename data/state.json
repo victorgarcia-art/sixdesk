@@ -1,7 +1,28 @@
 {
- "equity_eur": 473.34,
- "cash_eur": 473.34,
- "positions": {},
+ "equity_eur": 472.99,
+ "cash_eur": 338.1,
+ "positions": {
+  "GRIFFAINUSDT": {
+   "qty": 8509.23391370174,
+   "entry_price": 0.007926,
+   "cost_eur": 67.62,
+   "stop_price": 0.007371180000000001,
+   "target_price": 0.0091149,
+   "opened_ts": 1797473747153,
+   "thesis": "triple divergencia alcista hace 3h + ruptura por compresión con volumen 3.3σ",
+   "einstein": "sin LLM: regla pura"
+  },
+  "AAVEUSDT": {
+   "qty": 0.7539032863849765,
+   "entry_price": 89.46,
+   "cost_eur": 67.62,
+   "stop_price": 83.19779999999999,
+   "target_price": 102.87899999999999,
+   "opened_ts": 1797473747153,
+   "thesis": "triple divergencia alcista hace 2h + ruptura por compresión con volumen 0.99σ",
+   "einstein": "sin LLM: regla pura"
+  }
+ },
  "closed": [
   {
    "symbol": "OWLUSDT",
@@ -302,5 +323,5 @@
   }
  ],
  "lessons": [],
- "cycles": 360
+ "cycles": 361
 }
