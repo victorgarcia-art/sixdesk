@@ -1,5 +1,5 @@
 {
- "equity_eur": 480.0,
+ "equity_eur": 480.57,
  "cash_eur": 269.96,
  "positions": {
   "GRIFFAINUSDT": {
@@ -333,5 +333,5 @@
   }
  ],
  "lessons": [],
- "cycles": 364
+ "cycles": 365
 }
