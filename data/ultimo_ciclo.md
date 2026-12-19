@@ -1,6 +1,6 @@
 ```
-Ciclo 373 · 2026-12-19 19:45 UTC · 1165 pares · 80s
-Equity paper: 481.16 € · caja 269.96 € · abiertas 3
-Vigilancia (DIV3 <48h): 15 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: MTX(44h), COINDEPO(37h), CPNGON(28h), SOXSON(13h), LLYON(35h), ARIA(18h), MEGA(23h), POIS(33h), PONKE(29h), KMNO(19h), WCT(34h), XRD(22h), TRADE(46h), MAGMA(7h), SBTC(17h)
+Ciclo 374 · 2026-12-19 22:57 UTC · 1165 pares · 80s
+Equity paper: 482.65 € · caja 269.96 € · abiertas 3
+Vigilancia (DIV3 <48h): 14 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
+Vigilancia: MTX(47h), COINDEPO(40h), SOXSON(16h), CPNGON(31h), LLYON(38h), ARIA(21h), MEGA(26h), POIS(36h), PONKE(32h), WCT(37h), KMNO(22h), XRD(25h), SBTC(1h), MAGMA(10h)
 ```
