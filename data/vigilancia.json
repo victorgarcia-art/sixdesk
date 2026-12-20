@@ -1,68 +1,54 @@
 {
- "ts": 1797794161705,
+ "ts": 1797809019763,
  "watch": [
   {
    "symbol": "SOXSONUSDT",
-   "div3_hours_ago": 37,
+   "div3_hours_ago": 41,
    "rsi_pivot": 30.4,
-   "vol24": 147354,
-   "price": 3.281
+   "vol24": 142609,
+   "price": 3.259
   },
   {
    "symbol": "ARIAUSDT",
-   "div3_hours_ago": 42,
-   "rsi_pivot": 43.7,
-   "vol24": 77941,
-   "price": 0.16338
+   "div3_hours_ago": 2,
+   "rsi_pivot": 35.4,
+   "vol24": 75261,
+   "price": 0.16173
   },
   {
    "symbol": "UAIUSDT",
-   "div3_hours_ago": 3,
+   "div3_hours_ago": 7,
    "rsi_pivot": 43.3,
-   "vol24": 68832,
-   "price": 0.02803
-  },
-  {
-   "symbol": "XRDUSDT",
-   "div3_hours_ago": 46,
-   "rsi_pivot": 33.3,
-   "vol24": 63029,
-   "price": 0.0004501
-  },
-  {
-   "symbol": "MEGAUSDT",
-   "div3_hours_ago": 47,
-   "rsi_pivot": 42.5,
-   "vol24": 60090,
-   "price": 0.03855
-  },
-  {
-   "symbol": "KMNOUSDT",
-   "div3_hours_ago": 43,
-   "rsi_pivot": 52.9,
-   "vol24": 57837,
-   "price": 0.01782
+   "vol24": 66823,
+   "price": 0.02743
   },
   {
    "symbol": "BANANAS31USDT",
-   "div3_hours_ago": 10,
+   "div3_hours_ago": 14,
    "rsi_pivot": 39.8,
-   "vol24": 57454,
-   "price": 0.004955
+   "vol24": 57441,
+   "price": 0.00486
   },
   {
-   "symbol": "SBTCUSDT",
-   "div3_hours_ago": 10,
-   "rsi_pivot": 4.5,
-   "vol24": 55580,
-   "price": 44705.12
+   "symbol": "KMNOUSDT",
+   "div3_hours_ago": 47,
+   "rsi_pivot": 52.9,
+   "vol24": 56086,
+   "price": 0.01695
   },
   {
    "symbol": "MAGMAUSDT",
-   "div3_hours_ago": 31,
+   "div3_hours_ago": 35,
    "rsi_pivot": 42.3,
-   "vol24": 54475,
-   "price": 0.1864
+   "vol24": 55529,
+   "price": 0.18508
+  },
+  {
+   "symbol": "SBTCUSDT",
+   "div3_hours_ago": 14,
+   "rsi_pivot": 4.5,
+   "vol24": 55280,
+   "price": 44706.22
   }
  ]
 }

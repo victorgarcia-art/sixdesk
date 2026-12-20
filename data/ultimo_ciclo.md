@@ -1,7 +1,6 @@
 ```
-Ciclo 378 · 2026-12-20 19:16 UTC · 1162 pares · 79s
+Ciclo 379 · 2026-12-20 23:23 UTC · 1162 pares · 80s
 Equity paper: 480.03 € · caja 480.03 € · abiertas 0
-Vigilancia (DIV3 <48h): 9 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-⏹ HBARUSDT cerrada por caducidad +1.29% (+0.88 €)
-Vigilancia: SOXSON(37h), ARIA(42h), UAI(3h), XRD(46h), MEGA(47h), KMNO(43h), BANANAS31(10h), SBTC(10h), MAGMA(31h)
+Vigilancia (DIV3 <48h): 7 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
+Vigilancia: SOXSON(41h), ARIA(2h), UAI(7h), BANANAS31(14h), KMNO(47h), MAGMA(35h), SBTC(14h)
 ```
