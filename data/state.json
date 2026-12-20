@@ -1,27 +1,7 @@
 {
- "equity_eur": 483.26,
- "cash_eur": 269.96,
+ "equity_eur": 480.18,
+ "cash_eur": 411.01,
  "positions": {
-  "GRIFFAINUSDT": {
-   "qty": 8509.23391370174,
-   "entry_price": 0.007926,
-   "cost_eur": 67.62,
-   "stop_price": 0.007371180000000001,
-   "target_price": 0.0091149,
-   "opened_ts": 1797473747153,
-   "thesis": "triple divergencia alcista hace 3h + ruptura por compresión con volumen 3.3σ",
-   "einstein": "sin LLM: regla pura"
-  },
-  "AAVEUSDT": {
-   "qty": 0.7539032863849765,
-   "entry_price": 89.46,
-   "cost_eur": 67.62,
-   "stop_price": 83.19779999999999,
-   "target_price": 102.87899999999999,
-   "opened_ts": 1797473747153,
-   "thesis": "triple divergencia alcista hace 2h + ruptura por compresión con volumen 0.99σ",
-   "einstein": "sin LLM: regla pura"
-  },
   "HBARUSDT": {
    "qty": 1452.5990718407477,
    "entry_price": 0.04679,
@@ -330,8 +310,30 @@
    "opened_ts": 1794528637569,
    "closed_ts": 1794794059216,
    "thesis": "triple divergencia alcista hace 11h + ruptura por compresión con volumen 13.65σ"
+  },
+  {
+   "symbol": "GRIFFAINUSDT",
+   "reason": "caducidad",
+   "entry_price": 0.007926,
+   "exit_price": 0.008161,
+   "pnl_eur": 1.64,
+   "pnl_pct": 2.43,
+   "opened_ts": 1797473747153,
+   "closed_ts": 1797753398013,
+   "thesis": "triple divergencia alcista hace 3h + ruptura por compresión con volumen 3.3σ"
+  },
+  {
+   "symbol": "AAVEUSDT",
+   "reason": "caducidad",
+   "entry_price": 89.46,
+   "exit_price": 95.47,
+   "pnl_eur": 4.17,
+   "pnl_pct": 6.16,
+   "opened_ts": 1797473747153,
+   "closed_ts": 1797753398013,
+   "thesis": "triple divergencia alcista hace 2h + ruptura por compresión con volumen 0.99σ"
   }
  ],
  "lessons": [],
- "cycles": 375
+ "cycles": 376
 }

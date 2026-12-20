@@ -1,6 +1,8 @@
 ```
-Ciclo 375 · 2026-12-20 01:49 UTC · 1165 pares · 80s
-Equity paper: 483.26 € · caja 269.96 € · abiertas 3
-Vigilancia (DIV3 <48h): 13 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: COINDEPO(43h), SOXSON(19h), CPNGON(34h), LLYON(41h), ARIA(24h), MEGA(29h), POIS(39h), PONKE(35h), KMNO(25h), WCT(40h), SBTC(4h), MAGMA(13h), XRD(28h)
+Ciclo 376 · 2026-12-20 07:56 UTC · 1165 pares · 80s
+Equity paper: 480.18 € · caja 411.01 € · abiertas 1
+Vigilancia (DIV3 <48h): 12 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
+⏹ GRIFFAINUSDT cerrada por caducidad +2.43% (+1.64 €)
+⏹ AAVEUSDT cerrada por caducidad +6.16% (+4.17 €)
+Vigilancia: CPNGON(40h), SOXSON(25h), LLYON(47h), ARIA(30h), MEGA(35h), POIS(45h), KMNO(31h), PONKE(41h), XRD(34h), WCT(46h), SBTC(10h), MAGMA(19h)
 ```
