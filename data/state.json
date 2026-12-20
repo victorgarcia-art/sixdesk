@@ -1,18 +1,7 @@
 {
- "equity_eur": 481.01,
- "cash_eur": 411.01,
- "positions": {
-  "HBARUSDT": {
-   "qty": 1452.5990718407477,
-   "entry_price": 0.04679,
-   "cost_eur": 68.14,
-   "stop_price": 0.043514699999999996,
-   "target_price": 0.053808499999999995,
-   "opened_ts": 1797524911185,
-   "thesis": "triple divergencia alcista hace 16h + ruptura por compresión con volumen 0.86σ",
-   "einstein": "sin LLM: regla pura"
-  }
- },
+ "equity_eur": 480.03,
+ "cash_eur": 480.03,
+ "positions": {},
  "closed": [
   {
    "symbol": "OWLUSDT",
@@ -332,8 +321,19 @@
    "opened_ts": 1797473747153,
    "closed_ts": 1797753398013,
    "thesis": "triple divergencia alcista hace 2h + ruptura por compresión con volumen 0.99σ"
+  },
+  {
+   "symbol": "HBARUSDT",
+   "reason": "caducidad",
+   "entry_price": 0.04679,
+   "exit_price": 0.04764,
+   "pnl_eur": 0.88,
+   "pnl_pct": 1.29,
+   "opened_ts": 1797524911185,
+   "closed_ts": 1797794161082,
+   "thesis": "triple divergencia alcista hace 16h + ruptura por compresión con volumen 0.86σ"
   }
  ],
  "lessons": [],
- "cycles": 377
+ "cycles": 378
 }
