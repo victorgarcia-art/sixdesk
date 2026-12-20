@@ -1,5 +1,5 @@
 {
- "equity_eur": 480.18,
+ "equity_eur": 481.01,
  "cash_eur": 411.01,
  "positions": {
   "HBARUSDT": {
@@ -335,5 +335,5 @@
   }
  ],
  "lessons": [],
- "cycles": 376
+ "cycles": 377
 }

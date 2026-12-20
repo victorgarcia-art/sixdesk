@@ -1,89 +1,68 @@
 {
- "ts": 1797753399146,
+ "ts": 1797776559372,
  "watch": [
   {
    "symbol": "CPNGONUSDT",
-   "div3_hours_ago": 40,
+   "div3_hours_ago": 47,
    "rsi_pivot": 44.8,
-   "vol24": 154078,
-   "price": 17.95
+   "vol24": 150024,
+   "price": 18.01
   },
   {
    "symbol": "SOXSONUSDT",
-   "div3_hours_ago": 25,
+   "div3_hours_ago": 32,
    "rsi_pivot": 30.4,
-   "vol24": 151853,
-   "price": 3.275
-  },
-  {
-   "symbol": "LLYONUSDT",
-   "div3_hours_ago": 47,
-   "rsi_pivot": 30.3,
-   "vol24": 146262,
-   "price": 1319.8
-  },
-  {
-   "symbol": "ARIAUSDT",
-   "div3_hours_ago": 30,
-   "rsi_pivot": 43.7,
-   "vol24": 91059,
-   "price": 0.16398
+   "vol24": 148848,
+   "price": 3.288
   },
   {
    "symbol": "MEGAUSDT",
-   "div3_hours_ago": 35,
+   "div3_hours_ago": 42,
    "rsi_pivot": 42.5,
-   "vol24": 66626,
-   "price": 0.03993
+   "vol24": 65398,
+   "price": 0.03909
   },
   {
-   "symbol": "POISUSDT",
-   "div3_hours_ago": 45,
-   "rsi_pivot": 38.5,
-   "vol24": 61246,
-   "price": 0.00022
-  },
-  {
-   "symbol": "KMNOUSDT",
-   "div3_hours_ago": 31,
-   "rsi_pivot": 52.9,
-   "vol24": 58729,
-   "price": 0.01755
-  },
-  {
-   "symbol": "PONKEUSDT",
-   "div3_hours_ago": 41,
-   "rsi_pivot": 41.6,
-   "vol24": 58506,
-   "price": 0.01103
+   "symbol": "ARIAUSDT",
+   "div3_hours_ago": 37,
+   "rsi_pivot": 43.7,
+   "vol24": 65137,
+   "price": 0.16108
   },
   {
    "symbol": "XRDUSDT",
-   "div3_hours_ago": 34,
+   "div3_hours_ago": 41,
    "rsi_pivot": 33.3,
-   "vol24": 57887,
-   "price": 0.0004477
+   "vol24": 59731,
+   "price": 0.0004405
   },
   {
-   "symbol": "WCTUSDT",
-   "div3_hours_ago": 46,
-   "rsi_pivot": 46.6,
-   "vol24": 57164,
-   "price": 0.0226
+   "symbol": "KMNOUSDT",
+   "div3_hours_ago": 38,
+   "rsi_pivot": 52.9,
+   "vol24": 57684,
+   "price": 0.01771
   },
   {
-   "symbol": "SBTCUSDT",
-   "div3_hours_ago": 10,
-   "rsi_pivot": 3.3,
-   "vol24": 53848,
-   "price": 44707.74
+   "symbol": "BANANAS31USDT",
+   "div3_hours_ago": 5,
+   "rsi_pivot": 39.8,
+   "vol24": 57522,
+   "price": 0.005002
   },
   {
    "symbol": "MAGMAUSDT",
-   "div3_hours_ago": 19,
+   "div3_hours_ago": 26,
    "rsi_pivot": 42.3,
-   "vol24": 53646,
-   "price": 0.18869
+   "vol24": 54925,
+   "price": 0.18856
+  },
+  {
+   "symbol": "SBTCUSDT",
+   "div3_hours_ago": 5,
+   "rsi_pivot": 4.5,
+   "vol24": 54853,
+   "price": 44706.08
   }
  ]
 }
