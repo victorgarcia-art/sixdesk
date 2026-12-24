@@ -1,7 +1,18 @@
 {
- "equity_eur": 480.03,
- "cash_eur": 480.03,
- "positions": {},
+ "equity_eur": 479.85,
+ "cash_eur": 411.45,
+ "positions": {
+  "ZROUSDT": {
+   "qty": 106.27317810530054,
+   "entry_price": 0.6436,
+   "cost_eur": 68.58,
+   "stop_price": 0.5985479999999999,
+   "target_price": 0.7401399999999999,
+   "opened_ts": 1798134022381,
+   "thesis": "triple divergencia alcista hace 20h + ruptura por compresión con volumen 0.36σ",
+   "einstein": "sin LLM: regla pura"
+  }
+ },
  "closed": [
   {
    "symbol": "OWLUSDT",
@@ -335,5 +346,5 @@
   }
  ],
  "lessons": [],
- "cycles": 391
+ "cycles": 392
 }
