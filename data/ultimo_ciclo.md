@@ -1,6 +1,6 @@
 ```
-Ciclo 395 · 2026-12-25 10:16 UTC · 1135 pares · 78s
-Equity paper: 481.43 € · caja 411.45 € · abiertas 1
-Vigilancia (DIV3 <48h): 20 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: ZRO(37h), O(35h), AXTION(38h), GFSON(19h), ENPHON(19h), FCELON(14h), TERON(37h), APLDON(38h), EDEL(16h), CRDOON(38h), STRN(35h), XCX(34h), TAC(32h), OIL(USOON)(4h), BOME(45h)
+Ciclo 396 · 2026-12-25 17:39 UTC · 1135 pares · 78s
+Equity paper: 477.88 € · caja 411.45 € · abiertas 1
+Vigilancia (DIV3 <48h): 21 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
+Vigilancia: ZRO(44h), AXTION(45h), ENPHON(26h), GFSON(26h), APLDON(45h), FCELON(21h), TERON(44h), CRDOON(45h), EDEL(23h), O(42h), OIL(USOON)(11h), XCX(41h), STRN(42h), LISTA(0h), TAC(39h)
 ```
