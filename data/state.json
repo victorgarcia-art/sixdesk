@@ -1,18 +1,7 @@
 {
- "equity_eur": 476.47,
- "cash_eur": 411.45,
- "positions": {
-  "ZROUSDT": {
-   "qty": 106.27317810530054,
-   "entry_price": 0.6436,
-   "cost_eur": 68.58,
-   "stop_price": 0.5985479999999999,
-   "target_price": 0.7401399999999999,
-   "opened_ts": 1798134022381,
-   "thesis": "triple divergencia alcista hace 20h + ruptura por compresión con volumen 0.36σ",
-   "einstein": "sin LLM: regla pura"
-  }
- },
+ "equity_eur": 477.18,
+ "cash_eur": 477.18,
+ "positions": {},
  "closed": [
   {
    "symbol": "OWLUSDT",
@@ -343,8 +332,19 @@
    "opened_ts": 1797524911185,
    "closed_ts": 1797794161082,
    "thesis": "triple divergencia alcista hace 16h + ruptura por compresión con volumen 0.86σ"
+  },
+  {
+   "symbol": "ZROUSDT",
+   "reason": "caducidad",
+   "entry_price": 0.6436,
+   "exit_price": 0.6201,
+   "pnl_eur": -2.85,
+   "pnl_pct": -4.16,
+   "opened_ts": 1798134022381,
+   "closed_ts": 1798400318490,
+   "thesis": "triple divergencia alcista hace 20h + ruptura por compresión con volumen 0.36σ"
   }
  ],
  "lessons": [],
- "cycles": 404
+ "cycles": 405
 }
