@@ -1,5 +1,5 @@
 {
- "equity_eur": 477.74,
+ "equity_eur": 477.46,
  "cash_eur": 411.45,
  "positions": {
   "ZROUSDT": {
@@ -346,5 +346,5 @@
   }
  ],
  "lessons": [],
- "cycles": 401
+ "cycles": 402
 }

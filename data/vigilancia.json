@@ -1,81 +1,95 @@
 {
- "ts": 1798318063867,
+ "ts": 1798331771442,
  "watch": [
   {
    "symbol": "BRLUSDT",
-   "div3_hours_ago": 2,
+   "div3_hours_ago": 6,
    "rsi_pivot": 44.0,
-   "vol24": 206959,
-   "price": 0.1726
-  },
-  {
-   "symbol": "ASTSONUSDT",
-   "div3_hours_ago": 24,
-   "rsi_pivot": 37.0,
-   "vol24": 150682,
-   "price": 27.84
+   "vol24": 196003,
+   "price": 0.1727
   },
   {
    "symbol": "ARMONUSDT",
-   "div3_hours_ago": 13,
+   "div3_hours_ago": 17,
    "rsi_pivot": 46.3,
-   "vol24": 150423,
-   "price": 183.9
+   "vol24": 148888,
+   "price": 183.72
+  },
+  {
+   "symbol": "ASTSONUSDT",
+   "div3_hours_ago": 28,
+   "rsi_pivot": 37.0,
+   "vol24": 148548,
+   "price": 27.8
+  },
+  {
+   "symbol": "ETCHYUSDT",
+   "div3_hours_ago": 2,
+   "rsi_pivot": 54.2,
+   "vol24": 93012,
+   "price": 0.007986
   },
   {
    "symbol": "HANDYUSDT",
-   "div3_hours_ago": 4,
+   "div3_hours_ago": 8,
    "rsi_pivot": 36.7,
-   "vol24": 64861,
-   "price": 0.0008805
-  },
-  {
-   "symbol": "NMRUSDT",
-   "div3_hours_ago": 4,
-   "rsi_pivot": 37.5,
-   "vol24": 62349,
-   "price": 8.171
+   "vol24": 63557,
+   "price": 0.0008807
   },
   {
    "symbol": "TOWNSUSDT",
-   "div3_hours_ago": 28,
+   "div3_hours_ago": 32,
    "rsi_pivot": 47.9,
-   "vol24": 60300,
-   "price": 0.00067
+   "vol24": 60562,
+   "price": 0.000672
   },
   {
-   "symbol": "POISUSDT",
+   "symbol": "NMRUSDT",
    "div3_hours_ago": 8,
-   "rsi_pivot": 49.5,
-   "vol24": 57381,
-   "price": 0.0001301
+   "rsi_pivot": 37.5,
+   "vol24": 59660,
+   "price": 8.219
+  },
+  {
+   "symbol": "BABYDOGEUSDT",
+   "div3_hours_ago": 0,
+   "rsi_pivot": 44.5,
+   "vol24": 58495,
+   "price": 2.217e-10
   },
   {
    "symbol": "OIL(USOON)USDT",
-   "div3_hours_ago": 38,
+   "div3_hours_ago": 42,
    "rsi_pivot": 38.1,
-   "vol24": 57343,
-   "price": 134.16
+   "vol24": 58410,
+   "price": 133.13
   },
   {
-   "symbol": "LISTAUSDT",
-   "div3_hours_ago": 27,
-   "rsi_pivot": 37.1,
-   "vol24": 56292,
-   "price": 0.08841
+   "symbol": "POISUSDT",
+   "div3_hours_ago": 12,
+   "rsi_pivot": 49.5,
+   "vol24": 57959,
+   "price": 0.0001253
   },
   {
    "symbol": "TIBBIRUSDT",
-   "div3_hours_ago": 5,
+   "div3_hours_ago": 9,
    "rsi_pivot": 42.9,
-   "vol24": 53759,
-   "price": 0.1056
+   "vol24": 54504,
+   "price": 0.1053
+  },
+  {
+   "symbol": "LISTAUSDT",
+   "div3_hours_ago": 31,
+   "rsi_pivot": 37.1,
+   "vol24": 54016,
+   "price": 0.08759
   },
   {
    "symbol": "SPKUSDT",
-   "div3_hours_ago": 6,
+   "div3_hours_ago": 10,
    "rsi_pivot": 43.6,
-   "vol24": 50701,
+   "vol24": 50809,
    "price": 0.01494
   }
  ]
