@@ -1,6 +1,6 @@
 ```
-Ciclo 408 · 2026-12-28 16:20 UTC · 1126 pares · 78s
+Ciclo 409 · 2026-12-29 00:59 UTC · 1126 pares · 77s
 Equity paper: 477.18 € · caja 477.18 € · abiertas 0
 Vigilancia (DIV3 <48h): 19 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: DOT(21h), BRL(46h), ELSA(5h), TEL(20h), ETCHY(42h), 4(5h), EIGEN(21h), QNT(21h), AGENC(27h), SAGA(21h), PUNCH(9h), BABYDOGE(40h), ROLL(29h), DMTR(16h), YGG(33h)
+Vigilancia: DOT(29h), ELSA(13h), TEL(28h), SUPRA(5h), 4(1h), EIGEN(29h), AGENC(35h), SAGA(29h), PUNCH(17h), SD(3h), JTO(8h), QNT(29h), REDO(3h), DMTR(24h), YGG(41h)
 ```
