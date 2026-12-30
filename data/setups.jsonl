@@ -34,3 +34,4 @@
 {"ts": 1797473747153, "symbol": "AAVEUSDT", "price": 89.46, "vol24": 67350, "size_eur": 67.62, "stop": 83.1978, "target": 102.879, "decision": "approve", "conviction": null, "reason": "sin LLM: regla pura", "mode": "paper"}
 {"ts": 1797524911185, "symbol": "HBARUSDT", "price": 0.04679, "vol24": 1790759, "size_eur": 68.14, "stop": 0.0435147, "target": 0.0538085, "decision": "approve", "conviction": null, "reason": "sin LLM: regla pura", "mode": "paper"}
 {"ts": 1798134022381, "symbol": "ZROUSDT", "price": 0.6436, "vol24": 1067357, "size_eur": 68.58, "stop": 0.598548, "target": 0.74014, "decision": "approve", "conviction": null, "reason": "sin LLM: regla pura", "mode": "paper"}
+{"ts": 1798610464340, "symbol": "BSBUSDT", "price": 0.05785, "vol24": 113605, "size_eur": 68.17, "stop": 0.0538005, "target": 0.0665275, "decision": "approve", "conviction": null, "reason": "sin LLM: regla pura", "mode": "paper"}

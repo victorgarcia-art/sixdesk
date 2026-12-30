@@ -1,6 +1,7 @@
 ```
-Ciclo 412 · 2026-12-29 23:27 UTC · 1126 pares · 77s
-Equity paper: 477.18 € · caja 477.18 € · abiertas 0
-Vigilancia (DIV3 <48h): 28 · Setups DIV3→ruptura: 0 · aprobados 0 · rechazados 0
-Vigilancia: EDEL(14h), IBMON(8h), BSB(2h), SUPRA(28h), MIRA(2h), 4(24h), ORBIO(14h), ELSA(36h), BMT(6h), JTO(31h), SYN(5h), REDO(26h), B2(2h), SHX(15h), BR(1h)
+Ciclo 413 · 2026-12-30 06:01 UTC · 1127 pares · 77s
+Equity paper: 477.00 € · caja 409.01 € · abiertas 1
+Vigilancia (DIV3 <48h): 42 · Setups DIV3→ruptura: 1 · aprobados 1 · rechazados 0
+✅ BSBUSDT @ 0.05785 · 68.17 € · stop 0.0538005 · obj 0.0665275 · sin LLM: regla pura
+Vigilancia: TAO(6h), WLD(4h), LINK(6h), IBMON(15h), EDEL(20h), RKLBON(4h), BSB(9h), APE(6h), MIRA(9h), ELSA(42h), SUPRA(35h), 4(31h), VIRTUAL(4h), ORBIO(21h), BMT(12h)
 ```

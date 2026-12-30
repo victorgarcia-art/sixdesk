@@ -1,7 +1,18 @@
 {
- "equity_eur": 477.18,
- "cash_eur": 477.18,
- "positions": {},
+ "equity_eur": 477.0,
+ "cash_eur": 409.01,
+ "positions": {
+  "BSBUSDT": {
+   "qty": 1175.3039436967526,
+   "entry_price": 0.05785,
+   "cost_eur": 68.17,
+   "stop_price": 0.053800499999999994,
+   "target_price": 0.06652749999999999,
+   "opened_ts": 1798610464340,
+   "thesis": "triple divergencia alcista hace 9h + ruptura por compresión con volumen 1.14σ",
+   "einstein": "sin LLM: regla pura"
+  }
+ },
  "closed": [
   {
    "symbol": "OWLUSDT",
@@ -346,5 +357,5 @@
   }
  ],
  "lessons": [],
- "cycles": 412
+ "cycles": 413
 }
