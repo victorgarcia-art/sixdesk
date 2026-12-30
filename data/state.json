@@ -1,5 +1,5 @@
 {
- "equity_eur": 477.0,
+ "equity_eur": 478.02,
  "cash_eur": 409.01,
  "positions": {
   "BSBUSDT": {
@@ -357,5 +357,5 @@
   }
  ],
  "lessons": [],
- "cycles": 413
+ "cycles": 414
 }
