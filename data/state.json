@@ -1,18 +1,7 @@
 {
- "equity_eur": 475.49,
- "cash_eur": 409.01,
- "positions": {
-  "BSBUSDT": {
-   "qty": 1175.3039436967526,
-   "entry_price": 0.05785,
-   "cost_eur": 68.17,
-   "stop_price": 0.053800499999999994,
-   "target_price": 0.06652749999999999,
-   "opened_ts": 1798610464340,
-   "thesis": "triple divergencia alcista hace 9h + ruptura por compresión con volumen 1.14σ",
-   "einstein": "sin LLM: regla pura"
-  }
- },
+ "equity_eur": 475.1,
+ "cash_eur": 475.1,
+ "positions": {},
  "closed": [
   {
    "symbol": "OWLUSDT",
@@ -354,8 +343,19 @@
    "opened_ts": 1798134022381,
    "closed_ts": 1798400318490,
    "thesis": "triple divergencia alcista hace 20h + ruptura por compresión con volumen 0.36σ"
+  },
+  {
+   "symbol": "BSBUSDT",
+   "reason": "caducidad",
+   "entry_price": 0.05785,
+   "exit_price": 0.05638,
+   "pnl_eur": -2.08,
+   "pnl_pct": -3.05,
+   "opened_ts": 1798610464340,
+   "closed_ts": 1798888748174,
+   "thesis": "triple divergencia alcista hace 9h + ruptura por compresión con volumen 1.14σ"
   }
  ],
  "lessons": [],
- "cycles": 423
+ "cycles": 424
 }
